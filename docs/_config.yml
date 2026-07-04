@@ -1,0 +1,8 @@
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+
+title: DevOps 工程精要 — 从网络协议到大规模集群管理 (中译扩写版)
+description: "CIS-1912 DevOps: Deploying, Managing, and Maintaining Modern Software Systems — University of Pennsylvania"
+theme: jekyll-theme-cayman
